@@ -8,14 +8,18 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Morgan and Morgan (13), Barnes and Thornburg (8), Alston and Bird (5), Lewis Brisbois (5), Nelson Mullins (3), Gordon Rees (3), Burr and Forman (2), Greenberg Traurig (2)
 
+**4 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
+
 Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
+
+Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| [Burr and Forman](https://www.bellavego.com/firms/burr-and-forman?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Corporate Associate Attorney | Atlanta | 3+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Legal Assistant | Atlanta | 1+ yr | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
-| [Quintairos Prieto](https://www.bellavego.com/firms/quintairos-prieto?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Litigation and Financial Services Attorney | Atlanta | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
-| [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Case Manager | Atlanta | 2+ yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| *Members only* | Corporate Associate Attorney | Atlanta | 3+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| *Members only* | Legal Assistant | Atlanta | 1+ yr | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| *Members only* | Litigation and Financial Services Attorney | Atlanta | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| *Members only* | Case Manager | Atlanta | 2+ yrs | 2026-12-16 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Alston and Bird](https://www.bellavego.com/firms/alston-and-bird?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Paralegal - Trademarks | Atlanta | 0-2 yrs | 2026-12-15 | [Apply](https://www.bellavego.com/jobs/alston-and-bird-paralegal-trademarks-c2447c0?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Litigation Paralegal | Atlanta | 0-2 yrs | 2026-12-14 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-litigation-paralegal-d6821a6?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Morgan and Morgan](https://www.bellavego.com/firms/morgan-and-morgan?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Case Manager | Atlanta | 2+ yrs | 2026-12-11 | [Apply](https://www.bellavego.com/jobs/morgan-and-morgan-case-manager-4192732?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
