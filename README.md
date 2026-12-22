@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Morgan and Morgan (13), Beacon Hill Staffing Group (via Beacon Hill Staffing) (6), Lewis Brisbois (5), Alston and Bird (4), Barnes and Thornburg (4), Gordon Rees (3), Burr and Forman (2), Greenberg Traurig (2)
 
-Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
+**Get your 8 best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
 
@@ -43,7 +43,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Gordon Rees](https://www.bellavego.com/firms/gordon-rees?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Healthcare Litigation Attorneys | Atlanta | 3+ yrs | 2026-12-08 | [Apply](https://www.bellavego.com/jobs/gordon-rees-healthcare-litigation-attorneys-7d0388f?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Akerman](https://www.bellavego.com/firms/akerman?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Real Estate Paralegal | Atlanta | 0-2 yrs | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/akerman-real-estate-paralegal-9ed9533?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Commercial Real Estate Lending Paralegal | Atlanta | 5+ yrs | 2026-12-04 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-commercial-real-estate-lending-paralegal-0087e71?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
-| CIM Group | General Counsel, Terreva Renewables | Atlanta | 10+ yrs | 2026-12-03 | [Apply](https://www.bellavego.com/jobs/cim-group-general-counsel-terreva-renewables-1273b9f?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| [CIM Group](https://www.bellavego.com/firms/cim-group?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | General Counsel, Terreva Renewables | Atlanta | 10+ yrs | 2026-12-03 | [Apply](https://www.bellavego.com/jobs/cim-group-general-counsel-terreva-renewables-1273b9f?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Barnes and Thornburg](https://www.bellavego.com/firms/barnes-and-thornburg?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Legal Administrative Assistant | Atlanta | 0-2 yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/barnes-and-thornburg-legal-administrative-assistant-cea6796?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [BlackRock](https://www.bellavego.com/firms/blackrock?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Vice President, Institutional Asset Management Legal Counsel - | Atlanta | 6+ yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/blackrock-vice-president-institutional-asset-management-legal-counsel-5b84d8d?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Beacon Hill Staffing Group (via Beacon Hill Staffing)](https://www.bellavego.com/firms/beacon-hill-staffing-group-via-beacon-hill-staffing?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Due Diligence Counsel Attorney - REMOTE | Atlanta | 0-2 yrs | 2026-12-02 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-due-diligence-counsel-attorney-remote-1341b02?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
@@ -68,7 +68,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked daily.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
@@ -109,6 +109,12 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 - [Los Angeles Law Jobs](../../../los-angeles-law-jobs)
 - [Miami Law Jobs](../../../miami-law-jobs)
 - [San Francisco Finance Jobs](../../../san-francisco-finance-jobs)
+- [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
+- [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
+- [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
+- [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
+- [Venture Capital Jobs](../../../venture-capital-jobs)
+- [Restructuring and Distressed Jobs](../../../restructuring-distressed-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs). Spotted a wrong tag? Open an issue.
