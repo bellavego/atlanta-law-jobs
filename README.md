@@ -1,6 +1,6 @@
 # Atlanta Law Jobs
 
-**51 open roles at 21 employers** · updated December 22, 2026
+**51 open roles at 21 employers** · updated December 23, 2026
 
 Every open legal role in Atlanta: law firm associates, paralegals, legal assistants and in-house counsel.
 
