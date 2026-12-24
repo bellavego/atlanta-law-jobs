@@ -10,7 +10,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **2 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
 
-**Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
+**Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs).
 
@@ -18,8 +18,8 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
-| *Members only* | Intellectual Property Paralegal (patent prosecution, hybrid) | Atlanta | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
-| *Members only* | Products, Catastrophic & Industrial Litigation Associate (Atlanta, GA) | Atlanta | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| *Members only* | Intellectual Property Paralegal (patent prosecution, hybrid) | Atlanta | 0-2 yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=paralegal-legal-support&utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| *Members only* | Products, Catastrophic & Industrial Litigation Associate (Atlanta, GA) | Atlanta | 3+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=commercial-litigation&utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | Burr and Forman | Corporate Associate Attorney | Atlanta | 3+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/burr-and-forman-corporate-associate-attorney-f35c35c?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | Kutak Rock | Legal Secretary, Public Finance | Atlanta | 5+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/kutak-rock-legal-secretary-public-finance-53184e9?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Truist Securities](https://www.bellavego.com/firms/truist-securities?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Wholesale Credit Delivery (WCD) Corporate and Leverage Finance Associate | Atlanta | 6+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/truist-securities-wholesale-credit-delivery-wcd-corporate-and-leverage-finance-associate-16547c0?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
