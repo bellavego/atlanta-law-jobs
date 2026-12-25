@@ -2,17 +2,17 @@
 
 Legal roles in Atlanta: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**52 open postings from 22 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs)
+**52 open postings from 22 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs)
 
-**3** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) see them now.
+**1** was posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) see them now.
 
 Jump to: [Closing soonest](#closing-soonest)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
 | *New* | Litigation Staff Attorney (Non-Partnership Track) | Atlanta, GA | 3+ yrs |  | 2026-12-23 | [Opens Dec 26](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
-| *New* | Intellectual Property Paralegal (patent prosecution, hybrid) | Atlanta, GA | 0-2 yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/entry-level/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
-| *New* | Products, Catastrophic & Industrial Litigation Associate (Atlanta, GA) | Atlanta, GA | 3+ yrs |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/law/experienced/commercial-litigation?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| [Merchant and Gould](https://www.bellavego.com/firms/merchant-and-gould?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Intellectual Property Paralegal (patent prosecution, hybrid) | Atlanta, GA | 0-2 yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/merchant-and-gould-intellectual-property-paralegal-patent-prosecution-hybrid-82f941b?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
+| [Butler Snow](https://www.bellavego.com/firms/butler-snow?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Products, Catastrophic & Industrial Litigation Associate (Atlanta, GA) | Atlanta, GA | 3+ yrs |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/butler-snow-products-catastrophic-industrial-litigation-associate-atlanta-ga-0c2c9ed?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | Burr and Forman | Corporate Associate Attorney | Atlanta, GA | 3+ yrs |  | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/burr-and-forman-corporate-associate-attorney-f35c35c?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | Kutak Rock | Legal Secretary, Public Finance | Atlanta, GA | 5+ yrs | $60K-$90K | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/kutak-rock-legal-secretary-public-finance-53184e9?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
 | [Truist Securities](https://www.bellavego.com/firms/truist-securities?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) | Wholesale Credit Delivery (WCD) Corporate and Leverage Finance Associate | Atlanta, GA | 6+ yrs |  | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/truist-securities-wholesale-credit-delivery-wcd-corporate-and-leverage-finance-associate-16547c0?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs) |
