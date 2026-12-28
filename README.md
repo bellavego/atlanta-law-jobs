@@ -5,14 +5,14 @@ Legal roles in Atlanta: law firm associates, paralegals, legal assistants and in
 **How to open a role**
 
 1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 1 role on this list is newer than that, so the employer is hidden until the date shown. Members see it now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-trial), card needed, then $17 a month.
+2. A role is free for everyone once it is three days old.
 3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
 
-**55 open postings from 25 employers on our board** (52 different jobs; some are posted once per office) · updated December 26, 2026, once a day · [search and filter them](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.search)
+**55 open postings from 25 employers on our board** (52 different jobs; some are posted once per office) · updated December 27, 2026, once a day · [search and filter them](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.search)
 
-**Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Barnes and Thornburg (4), Alston and Bird (3), Gordon Rees (3), Greenberg Traurig (2). 6 postings state pay.
+**Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Barnes and Thornburg (4), Alston and Bird (3), Gordon Rees (3), Greenberg Traurig (2). 7 postings state pay.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+Jump to: [Closing soonest](#closing-soonest)
 
 ## Closing soonest
 
@@ -26,6 +26,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
+| [Voya Financial](https://www.bellavego.com/firms/voya-financial?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.firm) | [Derivatives Paralegal](https://www.bellavego.com/jobs/voya-financial-derivatives-paralegal-8652952?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 2+ yrs | $70K-$85K | Dec 24 | [Apply](https://www.bellavego.com/jobs/voya-financial-derivatives-paralegal-8652952?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
 | Beacon Hill Staffing Group | [Litigation Staff Attorney (Non-Partnership Track)](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-litigation-staff-attorney-non-partnership-track-959c9aa?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 3+ yrs |  | Dec 23 | [Apply](https://www.bellavego.com/jobs/beacon-hill-staffing-group-via-beacon-hi-litigation-staff-attorney-non-partnership-track-959c9aa?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
 | [Merchant and Gould](https://www.bellavego.com/firms/merchant-and-gould?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.firm) | [Intellectual Property Paralegal (patent prosecution, hybrid)](https://www.bellavego.com/jobs/merchant-and-gould-intellectual-property-paralegal-patent-prosecution-hybrid-82f941b?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 0-2 yrs (est.) |  | Dec 22 | [Apply](https://www.bellavego.com/jobs/merchant-and-gould-intellectual-property-paralegal-patent-prosecution-hybrid-82f941b?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
 | [Butler Snow](https://www.bellavego.com/firms/butler-snow?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.firm) | [Products, Catastrophic & Industrial Litigation Associate (Atlanta, GA)](https://www.bellavego.com/jobs/butler-snow-products-catastrophic-industrial-litigation-associate-atlanta-ga-0c2c9ed?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 3+ yrs |  | Dec 22 | [Apply](https://www.bellavego.com/jobs/butler-snow-products-catastrophic-industrial-litigation-associate-atlanta-ga-0c2c9ed?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
@@ -77,14 +78,6 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.firm) | [2027 Atlanta 1L Summer Associate](https://www.bellavego.com/jobs/baker-donelson-2027-atlanta-1l-summer-associate-3da13fc?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 1L |  | Nov 1 | [Apply](https://www.bellavego.com/jobs/baker-donelson-2027-atlanta-1l-summer-associate-3da13fc?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
 | Jones Walker | [Jones Walker Summer Program Application](https://www.bellavego.com/jobs/jones-walker-jones-walker-summer-program-application-b9782eb?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 0-2 yrs (est.) |  | Nov 1 | [Apply](https://www.bellavego.com/jobs/jones-walker-jones-walker-summer-program-application-b9782eb?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
 | [Smith Gambrell and Russell](https://www.bellavego.com/firms/smith-gambrell-and-russell/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.firm) | [2028 Summer Associate Program Application](https://www.bellavego.com/jobs/smith-gambrell-and-russell-2028-summer-associate-program-application-51ab448?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 2L |  | Oct 30 | [Apply](https://www.bellavego.com/jobs/smith-gambrell-and-russell-2028-summer-associate-program-application-51ab448?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
-
-## New in the last 3 days (1)
-
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
-
-| Role | Location | Link |
-|---|---|---|
-| Derivatives Paralegal | Atlanta, GA | [Opens Dec 27](https://www.bellavego.com/law/experienced/paralegal-legal-support?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=8652952&utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.locked-trial) |
 
 ## How to read this list
 
