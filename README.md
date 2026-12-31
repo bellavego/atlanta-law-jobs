@@ -2,21 +2,21 @@
 
 Legal roles in Atlanta: law firm associates, paralegals, legal assistants and in-house counsel.
 
-**57 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-search).
+**57 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [Closing soonest](#closing-soonest)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-account).** Free account with Google, no card. You need it to apply.
 
 **Newest free jobs**
 
 - [IP Trademark Paralegal](https://www.bellavego.com/jobs/greenberg-traurig-ip-trademark-paralegal-8017bec?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Greenberg Traurig · Atlanta, GA · posted Dec 27
-- [Derivatives Paralegal](https://www.bellavego.com/jobs/voya-financial-derivatives-paralegal-8652952?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Voya Financial · Atlanta, GA · posted Dec 24
-- [Intellectual Property Paralegal (patent prosecution, hybrid)](https://www.bellavego.com/jobs/merchant-and-gould-intellectual-property-paralegal-patent-prosecution-hybrid-82f941b?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Merchant and Gould · Atlanta, GA · posted Dec 22
+- [Derivatives Paralegal](https://www.bellavego.com/jobs/voya-financial-derivatives-paralegal-8652952?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Voya Financial · Atlanta, GA · $70K-$85K a year · posted Dec 24
+- [Intellectual Property Paralegal (patent prosecution, hybrid)](https://www.bellavego.com/jobs/merchant-and-gould-intellectual-property-paralegal-patent-prosecution-hybrid-82f941b?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Merchant and Gould · Atlanta, GA · $80K-$100K a year · posted Dec 22
 - [Products, Catastrophic & Industrial Litigation Associate (Atlanta, GA)](https://www.bellavego.com/jobs/butler-snow-products-catastrophic-industrial-litigation-associate-atlanta-ga-0c2c9ed?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Butler Snow · Atlanta, GA · posted Dec 22
 - [Corporate Associate Attorney](https://www.bellavego.com/jobs/burr-and-forman-corporate-associate-attorney-f35c35c?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Burr and Forman · Atlanta, GA · posted Dec 18
 
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-new). Sign in with Google, no card.
+**Closing in the next 60 days (1 job)**
+
+- **Jan 31** · [2027 1L Summer Associate](https://www.bellavego.com/jobs/bondurant-mixson-2027-1l-summer-associate-a67c0e4?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-closing) · Bondurant Mixson · Atlanta, GA
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -24,17 +24,7 @@ Jump to: [Closing soonest](#closing-soonest)
 
 **Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Modern Family Law (5), Barnes and Thornburg (4), Alston and Bird (3), Gordon Rees (3). 14 postings state pay.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/atlanta-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
-
-## Closing soonest
-
-| Closes | Employer | Roles |
-|---|---|---|
-| Jan 31 | Bondurant Mixson | [2027 1L Summer Associate](https://www.bellavego.com/jobs/bondurant-mixson-2027-1l-summer-associate-a67c0e4?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.closing) |
-
-Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.deadlines).
-
-## Open now
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/atlanta-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
@@ -127,4 +117,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/atlanta-law-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/atlanta-law-jobs/issues/new).
