@@ -4,6 +4,8 @@ Legal roles in Atlanta: law firm associates, paralegals, legal assistants and in
 
 **57 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [Closing soonest](#closing-soonest)
 
 **Newest free jobs**
@@ -14,7 +16,7 @@ Jump to: [Closing soonest](#closing-soonest)
 - [Products, Catastrophic & Industrial Litigation Associate (Atlanta, GA)](https://www.bellavego.com/jobs/butler-snow-products-catastrophic-industrial-litigation-associate-atlanta-ga-0c2c9ed?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Butler Snow · Atlanta, GA · posted Dec 22
 - [Corporate Associate Attorney](https://www.bellavego.com/jobs/burr-and-forman-corporate-associate-attorney-f35c35c?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-free) · Burr and Forman · Atlanta, GA · posted Dec 18
 
-**Every job on this list is free today.** Members see the next ones 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-new). 7-day trial, card needed, then $17 a month.
+**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/law/atlanta?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.top-new). Sign in with Google, no card.
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -106,7 +108,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
