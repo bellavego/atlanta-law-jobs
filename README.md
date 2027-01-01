@@ -20,12 +20,6 @@ Legal roles in Atlanta: law firm associates, paralegals, legal assistants and in
 
 **Closest lists:** [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
-**60 open postings from 27 employers on our board** (57 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Modern Family Law (5), Barnes and Thornburg (4), Alston and Bird (3), Gordon Rees (3). 14 postings state pay.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/atlanta-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
 | [Greenberg Traurig](https://www.bellavego.com/firms/greenberg-traurig?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.firm) | [IP Trademark Paralegal](https://www.bellavego.com/jobs/greenberg-traurig-ip-trademark-paralegal-8017bec?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 3+ yrs |  | Dec 27 | [Apply](https://www.bellavego.com/jobs/greenberg-traurig-ip-trademark-paralegal-8017bec?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
@@ -85,6 +79,14 @@ Legal roles in Atlanta: law firm associates, paralegals, legal assistants and in
 | [Baker Donelson](https://www.bellavego.com/firms/baker-donelson/1l-summer?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.firm) | [2027 Atlanta 1L Summer Associate](https://www.bellavego.com/jobs/baker-donelson-2027-atlanta-1l-summer-associate-3da13fc?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 1L |  | Nov 1 | [Apply](https://www.bellavego.com/jobs/baker-donelson-2027-atlanta-1l-summer-associate-3da13fc?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
 | Jones Walker | [Jones Walker Summer Program Application](https://www.bellavego.com/jobs/jones-walker-jones-walker-summer-program-application-b9782eb?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 0-2 yrs (est.) |  | Nov 1 | [Apply](https://www.bellavego.com/jobs/jones-walker-jones-walker-summer-program-application-b9782eb?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
 | [Smith Gambrell and Russell](https://www.bellavego.com/firms/smith-gambrell-and-russell/2l-summer-associate?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.firm) | [2028 Summer Associate Program Application](https://www.bellavego.com/jobs/smith-gambrell-and-russell-2028-summer-associate-program-application-51ab448?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.role) | Atlanta, GA | 2L |  | Oct 30 | [Apply](https://www.bellavego.com/jobs/smith-gambrell-and-russell-2028-summer-associate-program-application-51ab448?utm_source=github&utm_medium=list&utm_campaign=atlanta-law-jobs&utm_content=atlanta-law-jobs.apply) |
+
+## This list in numbers
+
+**60 open postings from 27 employers on our board** (57 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Morgan and Morgan (9), Lewis Brisbois (5), Modern Family Law (5), Barnes and Thornburg (4), Alston and Bird (3), Gordon Rees (3). 14 postings state pay.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/atlanta-law-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
